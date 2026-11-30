@@ -1,6 +1,5 @@
 {
  "actions": [],
- "allow_bulk_edit": 1,
  "allow_rename": 1,
  "creation": "2026-11-30 12:13:02.507193",
  "doctype": "DocType",
@@ -11,7 +10,9 @@
   "start_date",
   "end_date",
   "column_break_ashc",
-  "no_of_tickets"
+  "no_of_tickets",
+  "rate",
+  "amount"
  ],
  "fields": [
   {
@@ -46,14 +47,23 @@
    "fieldname": "no_of_tickets",
    "fieldtype": "Int",
    "label": "No of Tickets"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "label": "Rate"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Amount"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
- "link_display_mode": "Search",
  "links": [],
- "modified": "2026-11-30 12:13:43.803190",
+ "modified": "2026-11-30 12:41:34.184876",
  "modified_by": "Administrator",
  "module": "Local",
  "name": "Ticket Booking",
